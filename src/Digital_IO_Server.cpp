@@ -39,8 +39,8 @@ const int DOut[8] = {0, 1, 2, 3, 4, 5, 6, 7};
 struct
 {
   uint16_t valid = 0;
-  IPAddress ip = {192, 168, 178, 232};
-  IPAddress gateway = {192, 168, 178, 1};
+  IPAddress ip = {192, 168, 1, 12};
+  IPAddress gateway = {192, 168, 1, 34};
   IPAddress subnet = {255, 255, 255, 0};
   uint16_t port = 5025;
 } lanConfig;
@@ -114,12 +114,12 @@ static void SetDefaultLanConfig()
 {
   lanConfig.ip[0] = 192;
   lanConfig.ip[1] = 168;
-  lanConfig.ip[2] = 178;
-  lanConfig.ip[3] = 232;
+  lanConfig.ip[2] = 1;
+  lanConfig.ip[3] = 12;
   lanConfig.gateway[0] = 192;
   lanConfig.gateway[1] = 168;
-  lanConfig.gateway[2] = 178;
-  lanConfig.gateway[3] = 1;
+  lanConfig.gateway[2] = 1;
+  lanConfig.gateway[3] = 34;
   lanConfig.subnet[0] = 255;
   lanConfig.subnet[1] = 255;
   lanConfig.subnet[2] = 255;
